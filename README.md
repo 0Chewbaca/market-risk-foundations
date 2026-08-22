@@ -19,7 +19,7 @@ The repository connects financial concepts with practical data analysis, includi
 
 - [x] Prices, returns and P&L
 - [x] Trade validation and P&L reconciliation
-- [ ] Portfolio covariance and volatility
+- [x] Portfolio covariance and volatility
 - [ ] VaR, Expected Shortfall and stress testing
 - [ ] Futures and hedging
 - [ ] Options and scenario analysis
